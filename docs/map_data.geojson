@@ -838,6 +838,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.016568,
+          37.751208
+        ]
+      },
+      "properties": {
+        "iata": "MWA",
+        "name": "Veterans Airport of Southern Illinois",
+        "city": "Marion",
+        "country": "US"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -87.9048,
           41.9786
         ]
@@ -1038,6 +1054,22 @@
         "iata": "SLN",
         "name": "Salina Municipal Airport",
         "city": "Salina",
+        "country": "US"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.370003,
+          38.748697
+        ]
+      },
+      "properties": {
+        "iata": "STL",
+        "name": "St. Louis Lambert International Airport",
+        "city": "St Louis",
         "country": "US"
       }
     },
@@ -3419,6 +3451,56 @@
         "min_block": 1.0,
         "max_block": 2.1,
         "avg_credit": 1.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -87.9048,
+            41.9786
+          ],
+          [
+            -90.370003,
+            38.748697
+          ]
+        ]
+      },
+      "properties": {
+        "origin": "ORD",
+        "destination": "STL",
+        "count": 2,
+        "avg_block": 1.55,
+        "min_block": 1.5,
+        "max_block": 1.6,
+        "avg_credit": 1.45
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.016568,
+            37.751208
+          ],
+          [
+            -87.9048,
+            41.9786
+          ]
+        ]
+      },
+      "properties": {
+        "origin": "MWA",
+        "destination": "ORD",
+        "count": 1,
+        "avg_block": 1.5,
+        "min_block": 1.5,
+        "max_block": 1.5,
+        "avg_credit": 1.4
       }
     }
   ]
