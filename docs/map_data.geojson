@@ -758,6 +758,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -76.762333,
+          40.192838
+        ]
+      },
+      "properties": {
+        "iata": "MDT",
+        "name": "Harrisburg International Airport",
+        "city": "Harrisburg",
+        "country": "US"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -79.917598,
           39.643305
         ]
@@ -782,6 +798,22 @@
         "iata": "MKE",
         "name": "General Mitchell International Airport",
         "city": "Milwaukee",
+        "country": "US"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.5075,
+          41.448502
+        ]
+      },
+      "properties": {
+        "iata": "MLI",
+        "name": "Quad City International Airport",
+        "city": "Moline",
         "country": "US"
       }
     },
@@ -2046,11 +2078,11 @@
       "properties": {
         "origin": "GRB",
         "destination": "ORD",
-        "count": 4,
-        "avg_block": 1.525,
-        "min_block": 1.4,
+        "count": 6,
+        "avg_block": 1.4333,
+        "min_block": 1.2,
         "max_block": 1.9,
-        "avg_credit": 1.525
+        "avg_credit": 1.4667
       }
     },
     {
@@ -3196,11 +3228,11 @@
       "properties": {
         "origin": "MKE",
         "destination": "ORD",
-        "count": 2,
-        "avg_block": 0.95,
+        "count": 4,
+        "avg_block": 1.125,
         "min_block": 0.9,
-        "max_block": 1.0,
-        "avg_credit": 1.1
+        "max_block": 1.6,
+        "avg_credit": 1.2
       }
     },
     {
@@ -3246,11 +3278,11 @@
       "properties": {
         "origin": "ORD",
         "destination": "SBN",
-        "count": 2,
-        "avg_block": 0.95,
+        "count": 4,
+        "avg_block": 1.25,
         "min_block": 0.9,
-        "max_block": 1.0,
-        "avg_credit": 1.1
+        "max_block": 1.7,
+        "avg_credit": 1.325
       }
     },
     {
@@ -3471,9 +3503,9 @@
       "properties": {
         "origin": "ORD",
         "destination": "STL",
-        "count": 2,
-        "avg_block": 1.55,
-        "min_block": 1.5,
+        "count": 6,
+        "avg_block": 1.4,
+        "min_block": 1.2,
         "max_block": 1.6,
         "avg_credit": 1.45
       }
@@ -3496,11 +3528,86 @@
       "properties": {
         "origin": "MWA",
         "destination": "ORD",
+        "count": 3,
+        "avg_block": 1.5333,
+        "min_block": 1.2,
+        "max_block": 1.9,
+        "avg_credit": 1.5667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -90.5075,
+            41.448502
+          ],
+          [
+            -87.9048,
+            41.9786
+          ]
+        ]
+      },
+      "properties": {
+        "origin": "MLI",
+        "destination": "ORD",
         "count": 1,
-        "avg_block": 1.5,
-        "min_block": 1.5,
-        "max_block": 1.5,
-        "avg_credit": 1.4
+        "avg_block": 1.1,
+        "min_block": 1.1,
+        "max_block": 1.1,
+        "avg_credit": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.762333,
+            40.192838
+          ],
+          [
+            -87.9048,
+            41.9786
+          ]
+        ]
+      },
+      "properties": {
+        "origin": "MDT",
+        "destination": "ORD",
+        "count": 2,
+        "avg_block": 1.95,
+        "min_block": 1.9,
+        "max_block": 2.0,
+        "avg_credit": 2.05
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -96.741152,
+            43.585463
+          ],
+          [
+            -87.9048,
+            41.9786
+          ]
+        ]
+      },
+      "properties": {
+        "origin": "FSD",
+        "destination": "ORD",
+        "count": 2,
+        "avg_block": 1.75,
+        "min_block": 1.6,
+        "max_block": 1.9,
+        "avg_credit": 1.95
       }
     }
   ]
